@@ -12,3 +12,5 @@
 * 效果见
 * http://pan.baidu.com/s/1bsYBdO  
 * http://pan.baidu.com/s/1i4dlwzV
+* 可以爬整个站的图了，需要注意的是要修改setting.py里并发值，因为默认的是16，访问过快的时候爬不了几页就被封ip了，我改成2发现没有问题
+
